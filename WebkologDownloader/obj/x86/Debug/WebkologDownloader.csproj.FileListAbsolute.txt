@@ -1,0 +1,13 @@
+c:\users\webkolog\documents\visual studio 2010\Projects\WebkologDownloader\WebkologDownloader\bin\Debug\WebkologDownloader.exe
+c:\users\webkolog\documents\visual studio 2010\Projects\WebkologDownloader\WebkologDownloader\bin\Debug\WebkologDownloader.pdb
+c:\users\webkolog\documents\visual studio 2010\Projects\WebkologDownloader\WebkologDownloader\obj\x86\Debug\WebkologDownloader.AboutBox1.resources
+c:\users\webkolog\documents\visual studio 2010\Projects\WebkologDownloader\WebkologDownloader\obj\x86\Debug\WebkologDownloader.AddURLForm.resources
+c:\users\webkolog\documents\visual studio 2010\Projects\WebkologDownloader\WebkologDownloader\obj\x86\Debug\WebkologDownloader.EditColumns.resources
+c:\users\webkolog\documents\visual studio 2010\Projects\WebkologDownloader\WebkologDownloader\obj\x86\Debug\WebkologDownloader.Form1.resources
+c:\users\webkolog\documents\visual studio 2010\Projects\WebkologDownloader\WebkologDownloader\obj\x86\Debug\WebkologDownloader.Properties.Resources.resources
+c:\users\webkolog\documents\visual studio 2010\Projects\WebkologDownloader\WebkologDownloader\obj\x86\Debug\WebkologDownloader.csproj.GenerateResource.Cache
+c:\users\webkolog\documents\visual studio 2010\Projects\WebkologDownloader\WebkologDownloader\obj\x86\Debug\WebkologDownloader.exe
+c:\users\webkolog\documents\visual studio 2010\Projects\WebkologDownloader\WebkologDownloader\obj\x86\Debug\WebkologDownloader.pdb
+C:\Users\webkolog\Documents\Visual Studio 2010\Projects\WebkologDownloader\WebkologDownloader\obj\x86\Debug\WebkologDownloader.csprojResolveAssemblyReference.cache
+C:\Users\webkolog\Documents\Visual Studio 2010\Projects\WebkologDownloader\WebkologDownloader\obj\x86\Debug\WebkologDownloader.optionsForm.resources
+C:\Users\webkolog\Documents\Visual Studio 2010\Projects\WebkologDownloader\WebkologDownloader\obj\x86\Debug\WebkologDownloader.EditURL.resources
